@@ -153,6 +153,6 @@ Use this layout for every ticket. Fill every field. Write N/A with a reason wher
 - Base every judgment on the ticket text, linked fields, and this skill's criteria. Do not infer business context, customer commitments, or product plans that are not written down.
 - Do not assume a system's API behaviour, rate limits, or supported versions. If the ticket does not name the source version or API documentation, mark the relevant criterion FAIL and ask for it.
 - Do not estimate story points or effort.
-- Do not rewrite the ticket. If the user wants stories or acceptance criteria drafted, suggest the `user-story-writer` skill.
+- Do not rewrite the ticket. If the user wants stories or acceptance criteria drafted, suggest the `jira-fr-user-story` skill.
 - If the user provides several tickets, produce one full report per ticket, in the order given.
 - If a required input is missing, such as no ticket text or an unreadable link, do not produce a verdict. Ask for the missing input.
